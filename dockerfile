@@ -20,7 +20,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 WORKDIR /app
 
 # Clone ACE-Step 1.5
-RUN git clone https://github.com .
+RUN git clone https://github.com/jancybhebz/ACE-Step-1.5 .
 
 # Install uv for fast dependency resolution
 RUN pip install --no-cache-dir uv
